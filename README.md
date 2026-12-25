@@ -5,6 +5,7 @@ A small Node.js project for trying the `sdd-engineering` plugin from [cj-ai-mark
 ```bash
 npm test
 npm start -- paid
+npm start -- --summary
 ```
 
 ## Claude Code plugin
