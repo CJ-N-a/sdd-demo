@@ -9,7 +9,8 @@
     "cj-ai-marketplace": {
       "source": {
         "source": "git",
-        "url": "https://github.com/CJ-N-a/cj-ai-marketpalce.git"
+        "url": "https://github.com/CJ-N-a/cj-ai-marketpalce.git",
+        "ref": "stable"
       }
     }
   }

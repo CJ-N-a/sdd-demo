@@ -12,7 +12,7 @@ npm start -- paid
 `.claude/settings.json` enables `sdd-engineering` and its three dependencies for this project. To install them:
 
 ```bash
-claude plugin marketplace add https://github.com/CJ-N-a/cj-ai-marketpalce.git --scope project
+claude plugin marketplace add "https://github.com/CJ-N-a/cj-ai-marketpalce.git#stable" --scope project
 claude plugin install sdd-engineering@cj-ai-marketplace --scope project
 ```
 
