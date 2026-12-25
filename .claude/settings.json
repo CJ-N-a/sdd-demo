@@ -1,0 +1,17 @@
+{
+  "enabledPlugins": {
+    "sdd-engineering@cj-ai-marketplace": true,
+    "engineering-paved-path@cj-ai-marketplace": true,
+    "research-tools@cj-ai-marketplace": true,
+    "architecture-review@cj-ai-marketplace": true
+  },
+  "extraKnownMarketplaces": {
+    "cj-ai-marketplace": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/CJ-N-a/cj-ai-marketpalce.git",
+        "ref": "stable"
+      }
+    }
+  }
+}
